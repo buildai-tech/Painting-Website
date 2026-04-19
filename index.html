@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>California Decoration Painting Corp | Baldwin Park, CA</title>
+<meta name="description" content="Professional residential & commercial painting in Baldwin Park, CA. Interior, exterior, stucco & more. Free estimates. Call +1 626-324-3947."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet"/>
+
+<style>
+/* ═══════════════════════════
+   RESET & BASE
+═══════════════════════════ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{font-family:'DM Sans',sans-serif;background:#fff;color:#1c1c1c;overflow-x:hidden;line-height:1.6;}
+img{display:block;max-width:100%;height:auto;}
+a{text-decoration:none;color:inherit;}
+ul{list-style:none;}
+button{cursor:pointer;border:none;background:none;font-family:inherit;}
+input,select,textarea,button{font-family:'DM Sans',sans-serif;}
+
+/* ═══════════════════════════
+   VARIABLES
+═══════════════════════════ */
+:root{
+  --or:      #f97316;
+  --or-d:    #ea580c;
+  --or-xd:   #c2410c;
+  --or-lt:   #fff7ed;
+  --or-mid:  #fed7aa;
+  --dark:    #0d0d0d;
+  --dark3:   #1c1c1c;
+  --gray:    #6b7280;
+  --gborder: #e5e7eb;
+  --r:       8px;
+  --rl:      16px;
+  --sh-or:   0 8px 28px rgba(249,115,22,.35);
+  --tr:      .28s cubic-bezier(.4,0,.2,1);
+}
+
+/* ═══════════════════════════
+   LAYOUT
+═══════════════════════════ */
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 1.25rem;}
+section{padding:5rem 0;}
+
+/* ═══════════════════════════
+   TYPOGRAPHY / TAGS
+═══════════════════════════ */
+.tag{
+  display:inline-flex;align-items:center;
+  background:var(--or-lt);color:var(--or-d);
+  padding:.3rem .95rem;border-radius:100px;
+  font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+  border:1px solid var(--or-mid);
+}
+.tag-dark{background:rgba(249,115,22,.12);color:#fb923c;border-color:rgba(249,115,22,.25);}
+.divider{width:56px;height:4px;background:linear-gradient(90deg,var(--or),var(--or-d));border-radius:2px;}
+.mx-auto{margin-left:auto;margin-right:auto;}
+
+/* Section header */
+.sec-hd{text-align:center;margin-bottom:3.5rem;}
+.sec-hd h2{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(1.9rem,4vw,2.9rem);
+  font-weight:800;color:var(--dark3);
+  margin:.75rem 0;line-height:1.2;
+}
+.sec-hd p{color:var(--gray);font-size:1.05rem;max-width:480px;margin:.9rem auto 0;}
+
+/* ═══════════════════════════
+   BUTTONS
+═══════════════════════════ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.85rem 1.9rem;border-radius:var(--r);
+  font-weight:600;font-size:.97rem;letter-spacing:.02em;
+  transition:transform var(--tr),box-shadow var(--tr),background var(--tr);
+  white-space:nowrap;cursor:pointer;
+}
+.btn-or{background:linear-gradient(135deg,var(--or),var(--or-d));color:#fff;box-shadow:var(--sh-or);}
+.btn-or:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(249,115,22,.55);}
+.btn-ow{border:2px solid rgba(255,255,255,.65);color:#fff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);}
+.btn-ow:hover{background:rgba(255,255,255,.12);border-color:#fff;transform:translateY(-2px);}
+.btn-w{background:#fff;color:var(--or-d);font-weight:700;box-shadow:0 4px 20px rgba(0,0,0,.14);}
+.btn-w:hover{background:var(--or-lt);transform:translateY(-2px);}
+
+/* ═══════════════════════════
+   SCROLL REVEAL
+═══════════════════════════ */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease;}
+.rvl{opacity:0;transform:translateX(-28px);transition:opacity .7s ease,transform .7s ease;}
+.rvr{opacity:0;transform:translateX(28px);transition:opacity .7s ease,transform .7s ease;}
+.rv.on,.rvl.on,.rvr.on{opacity:1;transform:none;}
+
+/* ═══════════════════════════
+   NAVBAR
+═══════════════════════════ */
+#nb{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  padding:.9rem 1.25rem;
+  transition:background .3s,box-shadow .3s;
+}
+#nb.sc{background:rgba(13,13,13,.97);box-shadow:0 2px 24px rgba(0,0,0,.4);}
+.nb-in{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;}
+.nb-logo{display:flex;align-items:center;gap:.75rem;}
+.nb-logo-icon{
+  width:40px;height:40px;border-radius:10px;
+  background:linear-gradient(135deg,var(--or),var(--or-d));
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.2rem;box-shadow:0 4px 12px rgba(249,115,22,.4);flex-shrink:0;
+}
+.nb-logo-name{font-family:'Playfair Display',serif;color:#fff;font-size:.97rem;font-weight:700;line-height:1.2;}
+.nb-logo-sub{color:#fb923c;font-size:.72rem;font-weight:500;letter-spacing:.05em;}
+.nb-links{display:flex;align-items:center;gap:1.8rem;}
+.nb-links a{color:rgba(255,255,255,.8);font-size:.9rem;font-weight:500;transition:color .2s;}
+.nb-links a:hover{color:var(--or);}
+
+/* Hamburger */
+.hbg{
+  display:none;flex-direction:column;gap:5px;padding:.4rem;
+  background:rgba(255,255,255,.08);border-radius:6px;
+}
+.hbg span{display:block;width:22px;height:2px;background:#fff;border-radius:2px;transition:all .3s;}
+
+/* Mobile menu */
+.mob-menu{
+  display:none;
+  position:absolute;top:100%;left:0;right:0;
+  background:rgba(13,13,13,.98);
+  border-top:1px solid rgba(255,255,255,.08);
+  padding:1.25rem;
+}
+.mob-menu.open{display:block;}
+.mob-menu a{
+  display:block;color:rgba(255,255,255,.85);padding:.75rem 0;
+  font-size:1rem;font-weight:500;
+  border-bottom:1px solid rgba(255,255,255,.06);
+  transition:color .2s;
+}
+.mob-menu a:hover{color:var(--or);}
+.mob-menu .btn{margin-top:1rem;width:100%;}
+
+@media(max-width:860px){.nb-links,.nb-cta{display:none!important;}.hbg{display:flex;}}
+
+/* ═══════════════════════════
+   HERO
+═══════════════════════════ */
+.hero{
+  min-height:100vh;display:flex;align-items:center;
+  position:relative;overflow:hidden;background:#0d0d0d;
+}
+.hero-img{
+  position:absolute;inset:0;
+  background-image:url('https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=1800&q=80');
+  background-size:cover;background-position:center;
+  opacity:.42;
+}
+.hero-ov{
+  position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(10,10,10,.88) 0%,rgba(10,10,10,.52) 60%,rgba(234,88,12,.1) 100%);
+}
+.hero-ct{
+  position:relative;z-index:1;
+  max-width:1200px;margin:0 auto;
+  padding:7rem 1.25rem 5rem;width:100%;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  padding:.45rem 1.1rem;border-radius:100px;margin-bottom:1.75rem;
+}
+.hero-badge span{color:rgba(255,255,255,.75);font-size:.85rem;}
+.hero-ct h1{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(2.3rem,5.5vw,4.1rem);
+  color:#fff;font-weight:800;line-height:1.15;
+  margin-bottom:1.2rem;max-width:680px;
+}
+.hero-ct h1 em{color:var(--or);font-style:normal;}
+.hero-ct p{
+  color:rgba(255,255,255,.72);font-size:1.15rem;
+  max-width:520px;margin-bottom:2rem;line-height:1.75;
+}
+.hero-ct p strong{color:#fff;}
+.hero-btns{display:flex;flex-wrap:wrap;gap:.85rem;margin-bottom:3.25rem;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.75rem;}
+.hs-val{font-family:'Playfair Display',serif;font-size:2.1rem;font-weight:700;color:#fff;line-height:1;}
+.hs-lbl{color:rgba(255,255,255,.5);font-size:.82rem;margin-top:.3rem;}
+.hs-sep{width:1px;background:rgba(255,255,255,.14);align-self:stretch;}
+
+/* Scroll cue */
+.scroll-cue{
+  position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);
+  animation:floatY 2.8s ease-in-out infinite;
+}
+.sc-ring{
+  width:24px;height:40px;border:2px solid rgba(255,255,255,.3);
+  border-radius:12px;display:flex;justify-content:center;padding-top:6px;
+}
+.sc-dot{width:4px;height:8px;background:rgba(255,255,255,.6);border-radius:2px;}
+@keyframes floatY{0%,100%{transform:translateX(-50%) translateY(0);}50%{transform:translateX(-50%) translateY(-9px);}}
+
+@media(max-width:540px){
+  .hs-sep{display:none;}
+  .hero-stats{gap:1.2rem;}
+}
+
+/* ═══════════════════════════
+   TRUST BAR
+═══════════════════════════ */
+.tbar{
+  background:linear-gradient(135deg,var(--dark) 0%,#1c1c1c 100%);
+  border-top:3px solid var(--or-d);
+  padding:1.4rem 1.25rem;
+}
+.tbar-in{
+  max-width:1200px;margin:0 auto;
+  display:flex;flex-wrap:wrap;justify-content:center;gap:1.25rem 2.5rem;
+}
+.ti{display:flex;align-items:center;gap:.75rem;}
+.ti-icon{font-size:1.4rem;}
+.ti-name{color:#fff;font-weight:600;font-size:.88rem;}
+.ti-sub{color:rgba(255,255,255,.42);font-size:.75rem;margin-top:.1rem;}
+.ti-sep{width:1px;background:rgba(255,255,255,.1);align-self:stretch;min-height:34px;}
+@media(max-width:580px){.ti-sep{display:none;}}
+
+/* ═══════════════════════════
+   SERVICES
+═══════════════════════════ */
+.svc-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1.25rem;
+}
+@media(max-width:860px){.svc-grid{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:520px){.svc-grid{grid-template-columns:1fr;}}
+
+.svc-card{
+  background:#fff;border:1.5px solid #f0ece8;
+  border-radius:var(--rl);padding:2rem;
+  position:relative;overflow:hidden;
+  transition:transform var(--tr),box-shadow var(--tr),border-color var(--tr);
+}
+.svc-card::before{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(249,115,22,.04),transparent);
+  opacity:0;transition:opacity .35s;pointer-events:none;
+}
+.svc-card:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(0,0,0,.10);border-color:var(--or);}
+.svc-card:hover::before{opacity:1;}
+.svc-ico{
+  width:56px;height:56px;border-radius:12px;
+  background:linear-gradient(135deg,#fff7ed,#fed7aa);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.6rem;margin-bottom:1.25rem;
+  transition:transform .3s;
+}
+.svc-card:hover .svc-ico{transform:scale(1.1) rotate(-4deg);}
+.svc-card h3{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;color:var(--dark3);margin-bottom:.6rem;}
+.svc-card p{color:var(--gray);font-size:.9rem;line-height:1.65;}
+.svc-link{display:inline-flex;align-items:center;gap:.25rem;color:var(--or);font-size:.88rem;font-weight:600;margin-top:1rem;transition:gap .2s;}
+.svc-card:hover .svc-link{gap:.5rem;}
+
+/* ═══════════════════════════
+   ABOUT
+═══════════════════════════ */
+.about-sec{background:#f9f7f5;}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;}
+@media(max-width:860px){.g2{grid-template-columns:1fr;}}
+
+.abt-img-wrap{position:relative;}
+.abt-img-wrap img{
+  width:100%;
+  height:460px;
+  object-fit:cover;
+  object-position:center;
+  border-radius:var(--rl);
+  box-shadow:0 12px 40px rgba(0,0,0,.14);
+  display:block;
+}
+.abt-badge{
+  position:absolute;bottom:-1rem;left:-1rem;
+  background:linear-gradient(135deg,var(--or),var(--or-d));
+  color:#fff;padding:1.1rem 1.4rem;border-radius:12px;
+  box-shadow:0 10px 32px rgba(249,115,22,.4);
+}
+.abt-badge .num{font-family:'Playfair Display',serif;font-size:2rem;font-weight:800;line-height:1;}
+.abt-badge .lbl{font-size:.72rem;font-weight:600;opacity:.9;margin-top:.2rem;}
+.abt-star{
+  position:absolute;top:1.25rem;right:1.25rem;
+  background:#fff;border-radius:12px;padding:.85rem 1.2rem;
+  box-shadow:0 8px 28px rgba(0,0,0,.14);
+  display:flex;align-items:center;gap:.7rem;
+}
+.abt-star .sn{font-family:'Playfair Display',serif;font-size:1.55rem;font-weight:800;color:var(--dark3);line-height:1;}
+.abt-star .sl{font-size:.72rem;color:var(--gray);margin-top:.1rem;}
+
+.abt-txt h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.55rem);font-weight:800;color:var(--dark3);margin:.8rem 0 1rem;line-height:1.2;}
+.abt-txt h2 em{color:var(--or);font-style:normal;}
+.abt-txt p{color:var(--gray);font-size:1rem;line-height:1.75;margin-bottom:1rem;}
+
+.feat-list{margin-top:1.5rem;}
+.feat-item{display:flex;align-items:flex-start;gap:.85rem;margin-bottom:1.1rem;}
+.feat-chk{
+  width:24px;height:24px;border-radius:50%;
+  background:var(--or-lt);border:1.5px solid var(--or-mid);
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;margin-top:.15rem;
+  color:var(--or-d);font-size:.75rem;font-weight:700;
+}
+.feat-item strong{color:var(--dark3);font-weight:600;}
+.feat-item span{color:var(--gray);font-size:.9rem;}
+
+@media(max-width:860px){
+  .abt-img-wrap img{height:300px;}
+  .abt-badge{left:0;bottom:-.75rem;}
+}
+
+/* ═══════════════════════════
+   GALLERY
+═══════════════════════════ */
+.gal-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1rem;
+}
+@media(max-width:700px){.gal-grid{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:420px){.gal-grid{grid-template-columns:1fr;}}
+
+.gal-item{
+  position:relative;overflow:hidden;
+  border-radius:var(--r);height:210px;
+  background:#e5e0db;
+}
+.gal-item img{
+  width:100%;height:100%;
+  object-fit:cover;object-position:center;
+  transition:transform .55s cubic-bezier(.4,0,.2,1);
+  display:block;
+}
+.gal-item:hover img{transform:scale(1.08);}
+.gal-ov{
+  position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(0,0,0,.6) 0%,transparent 55%);
+  opacity:0;transition:opacity .3s;
+  display:flex;align-items:flex-end;padding:1rem;
+}
+.gal-item:hover .gal-ov{opacity:1;}
+.gal-ov span{color:#fff;font-size:.82rem;font-weight:500;}
+.ba-lbl{
+  position:absolute;top:.6rem;left:.6rem;z-index:2;
+  background:rgba(0,0,0,.65);color:#fff;
+  font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  padding:.2rem .55rem;border-radius:3px;
+  backdrop-filter:blur(4px);
+}
+.ba-lbl.after{left:auto;right:.6rem;background:rgba(234,88,12,.9);}
+
+/* ═══════════════════════════
+   TESTIMONIALS
+═══════════════════════════ */
+.test-sec{background:linear-gradient(135deg,#0d0d0d 0%,#1a1a1a 100%);}
+.test-sec .sec-hd h2{color:#fff;}
+.test-sec .sec-hd p{color:rgba(255,255,255,.45);}
+
+.slider-wrap{overflow:hidden;}
+.sl-track{display:flex;transition:transform .5s cubic-bezier(.4,0,.2,1);}
+.tc{flex:0 0 100%;padding:0 .5rem;}
+@media(min-width:700px){.tc{flex:0 0 50%;}}
+@media(min-width:1024px){.tc{flex:0 0 33.333%;}}
+
+.tc-in{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.07);
+  border-radius:var(--rl);padding:2rem;
+  transition:border-color .3s;
+}
+.tc-in:hover{border-color:rgba(249,115,22,.35);}
+.tc-stars{color:#fb923c;font-size:1rem;margin-bottom:.85rem;letter-spacing:.1em;}
+.tc-txt{color:rgba(255,255,255,.78);font-size:.93rem;line-height:1.7;margin-bottom:1.4rem;}
+.tc-auth{display:flex;align-items:center;gap:.75rem;}
+.tc-av{
+  width:40px;height:40px;border-radius:50%;
+  background:linear-gradient(135deg,var(--or),var(--or-d));
+  display:flex;align-items:center;justify-content:center;
+  color:#fff;font-family:'Playfair Display',serif;font-weight:700;font-size:1rem;
+  flex-shrink:0;
+}
+.tc-name{color:#fff;font-weight:600;font-size:.9rem;}
+.tc-loc{color:rgba(255,255,255,.38);font-size:.78rem;}
+
+.sl-ctrl{display:flex;align-items:center;justify-content:center;gap:1rem;margin-top:2.5rem;}
+.sl-btn{
+  width:44px;height:44px;border-radius:50%;
+  border:1.5px solid rgba(255,255,255,.2);color:#fff;font-size:1rem;
+  display:flex;align-items:center;justify-content:center;
+  transition:background var(--tr),border-color var(--tr);
+}
+.sl-btn:hover{background:var(--or);border-color:var(--or);}
+.dots-row{display:flex;gap:.5rem;align-items:center;}
+.dot-el{width:8px;height:8px;border-radius:4px;background:rgba(255,255,255,.25);transition:width .3s,background .3s;}
+.dot-el.on{width:24px;background:var(--or);}
+
+/* ═══════════════════════════
+   CTA BAND
+═══════════════════════════ */
+.cta-band{
+  background:linear-gradient(135deg,var(--or-d) 0%,var(--or) 50%,var(--or-xd) 100%);
+  padding:5rem 1.25rem;text-align:center;position:relative;overflow:hidden;
+}
+.cta-band::before,.cta-band::after{
+  content:'';position:absolute;border-radius:50%;
+  background:rgba(255,255,255,.06);pointer-events:none;
+}
+.cta-band::before{width:500px;height:500px;top:-200px;right:-100px;}
+.cta-band::after{width:400px;height:400px;bottom:-200px;left:-100px;}
+.cta-band h2{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(1.8rem,4vw,2.8rem);
+  color:#fff;font-weight:800;margin-bottom:.75rem;
+  position:relative;z-index:1;
+}
+.cta-band p{
+  color:rgba(255,255,255,.8);font-size:1.1rem;
+  max-width:480px;margin:0 auto 2rem;
+  position:relative;z-index:1;
+}
+.cta-btns{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;position:relative;z-index:1;}
+
+/* ═══════════════════════════
+   CONTACT
+═══════════════════════════ */
+.ci h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.5rem);font-weight:800;color:var(--dark3);margin:.8rem 0 1rem;line-height:1.2;}
+.ci p{color:var(--gray);font-size:1rem;line-height:1.75;margin-bottom:2rem;}
+.c-item{display:flex;align-items:flex-start;gap:1rem;margin-bottom:1.5rem;}
+.c-ico{
+  width:48px;height:48px;border-radius:12px;
+  background:var(--or-lt);border:1.5px solid var(--or-mid);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.25rem;flex-shrink:0;
+}
+.c-lbl{font-weight:600;color:var(--dark3);margin-bottom:.2rem;font-size:.95rem;}
+.c-item a{color:var(--or);font-weight:500;font-size:.95rem;}
+.c-item a:hover{color:var(--or-d);}
+.c-sub{color:var(--gray);font-size:.82rem;}
+
+.form-box{
+  background:#f9f7f5;border-radius:var(--rl);
+  padding:2.25rem;border:1px solid #f0ece8;
+}
+.form-box h3{font-family:'Playfair Display',serif;font-size:1.55rem;font-weight:700;color:var(--dark3);margin-bottom:1.5rem;}
+.fg{margin-bottom:1.25rem;}
+.fl{display:block;font-size:.85rem;font-weight:600;color:var(--dark3);margin-bottom:.5rem;}
+.fc{
+  width:100%;padding:.8rem 1rem;
+  border:1.5px solid #e5e0db;border-radius:var(--r);
+  font-size:.95rem;background:#fff;outline:none;
+  transition:border-color .2s,box-shadow .2s;color:var(--dark3);
+}
+.fc:focus{border-color:var(--or);box-shadow:0 0 0 3px rgba(249,115,22,.12);}
+textarea.fc{resize:vertical;min-height:110px;}
+.f-sub{
+  width:100%;padding:1rem;border-radius:var(--r);
+  background:linear-gradient(135deg,var(--or),var(--or-d));
+  color:#fff;font-weight:600;font-size:1rem;
+  box-shadow:var(--sh-or);cursor:pointer;border:none;
+  transition:transform var(--tr),box-shadow var(--tr);
+}
+.f-sub:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(249,115,22,.55);}
+.f-note{text-align:center;color:var(--gray);font-size:.78rem;margin-top:.75rem;}
+
+.ok-msg{display:none;text-align:center;padding:3rem 1rem;}
+.ok-msg.show{display:block;}
+.ok-msg .em{font-size:3rem;margin-bottom:1rem;}
+.ok-msg h4{font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--dark3);margin-bottom:.5rem;}
+.ok-msg p{color:var(--gray);}
+
+/* ═══════════════════════════
+   FOOTER
+═══════════════════════════ */
+footer{background:var(--dark);color:rgba(255,255,255,.5);padding:3.5rem 1.25rem 2rem;}
+.ft-in{max-width:1200px;margin:0 auto;}
+.ft-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;
+  padding-bottom:2.5rem;border-bottom:1px solid rgba(255,255,255,.08);
+}
+@media(max-width:680px){.ft-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:400px){.ft-grid{grid-template-columns:1fr;}}
+.ft-brand{display:flex;align-items:center;gap:.75rem;margin-bottom:1rem;}
+.ft-icon{
+  width:38px;height:38px;border-radius:9px;
+  background:linear-gradient(135deg,var(--or),var(--or-d));
+  display:flex;align-items:center;justify-content:center;font-size:1.1rem;
+}
+.ft-name{font-family:'Playfair Display',serif;color:#fff;font-weight:700;font-size:.95rem;}
+.ft-sub-nm{color:#fb923c;font-size:.7rem;}
+footer p{font-size:.88rem;line-height:1.7;}
+.ft-hd{color:#fff;font-weight:600;font-size:.92rem;margin-bottom:1rem;}
+.ft-links li{margin-bottom:.6rem;}
+.ft-links a{color:rgba(255,255,255,.5);font-size:.88rem;transition:color .2s;}
+.ft-links a:hover{color:var(--or);}
+.ft-ci{display:flex;align-items:center;gap:.6rem;margin-bottom:.8rem;font-size:.88rem;}
+.ft-ci a{color:rgba(255,255,255,.5);transition:color .2s;}
+.ft-ci a:hover{color:var(--or);}
+.ft-copy{text-align:center;font-size:.77rem;color:rgba(255,255,255,.22);margin-top:2rem;}
+
+/* ═══════════════════════════
+   FLOATING BTNS
+═══════════════════════════ */
+.fl-btn{
+  position:fixed;right:1.25rem;z-index:999;
+  width:54px;height:54px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 6px 24px rgba(0,0,0,.3);
+  transition:transform .25s,box-shadow .25s;
+}
+.fl-btn:hover{transform:scale(1.12);box-shadow:0 10px 32px rgba(0,0,0,.4);}
+.fl-call{bottom:7.5rem;background:linear-gradient(135deg,var(--or),var(--or-d));}
+.fl-wa{bottom:2.25rem;background:#25d366;}
+.fl-btn svg{width:24px;height:24px;}
+</style>
+</head>
+<body>
+
+<!-- ══════════ NAVBAR ══════════ -->
+<nav id="nb">
+  <div class="nb-in">
+    <a href="#" class="nb-logo">
+      <div class="nb-logo-icon">🎨</div>
+      <div>
+        <div class="nb-logo-name">California Decoration</div>
+        <div class="nb-logo-sub">Painting Corp</div>
+      </div>
+    </a>
+    <ul class="nb-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nb-cta">
+      <a href="tel:+16263243947" class="btn btn-or">📞 626-324-3947</a>
+    </div>
+    <button class="hbg" id="hbg" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mob-menu" id="mob">
+    <a href="#services" onclick="closeMob()">Services</a>
+    <a href="#about" onclick="closeMob()">About</a>
+    <a href="#gallery" onclick="closeMob()">Gallery</a>
+    <a href="#testimonials" onclick="closeMob()">Reviews</a>
+    <a href="#contact" onclick="closeMob()">Contact</a>
+    <a href="tel:+16263243947" class="btn btn-or">📞 Call Now</a>
+  </div>
+</nav>
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero" id="home">
+  <div class="hero-img"></div>
+  <div class="hero-ov"></div>
+  <div class="hero-ct">
+    <div class="hero-badge rv">
+      <span>⭐⭐⭐⭐⭐</span>
+      <span>4.9 Rating · 33+ Happy Clients in California</span>
+    </div>
+    <h1 class="rv" style="transition-delay:.1s">
+      Transform Your Home with <em>Expert Painting</em> Services
+    </h1>
+    <p class="rv" style="transition-delay:.18s">
+      Professional, Reliable &amp; Affordable Painting in <strong>Baldwin Park, CA</strong>.
+      Interior, exterior, stucco &amp; more — done right the first time.
+    </p>
+    <div class="hero-btns rv" style="transition-delay:.26s">
+      <a href="#contact" class="btn btn-or">✏️ Get Free Quote</a>
+      <a href="tel:+16263243947" class="btn btn-ow">📞 Call Now</a>
+    </div>
+    <div class="hero-stats rv" style="transition-delay:.34s">
+      <div>
+        <div class="hs-val">10+</div>
+        <div class="hs-lbl">Years Experience</div>
+      </div>
+      <div class="hs-sep"></div>
+      <div>
+        <div class="hs-val">500+</div>
+        <div class="hs-lbl">Projects Completed</div>
+      </div>
+      <div class="hs-sep"></div>
+      <div>
+        <div class="hs-val">4.9★</div>
+        <div class="hs-lbl">Average Rating</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue">
+    <div class="sc-ring"><div class="sc-dot"></div></div>
+  </div>
+</section>
+
+<!-- ══════════ TRUST BAR ══════════ -->
+<div class="tbar">
+  <div class="tbar-in">
+    <div class="ti">
+      <span class="ti-icon">⭐</span>
+      <div><div class="ti-name">4.9 / 5 Rating</div><div class="ti-sub">33 Verified Reviews</div></div>
+    </div>
+    <div class="ti-sep"></div>
+    <div class="ti">
+      <span class="ti-icon">🏠</span>
+      <div><div class="ti-name">Residential &amp; Commercial</div><div class="ti-sub">All project sizes welcome</div></div>
+    </div>
+    <div class="ti-sep"></div>
+    <div class="ti">
+      <span class="ti-icon">✅</span>
+      <div><div class="ti-name">Licensed &amp; Insured</div><div class="ti-sub">California State Certified</div></div>
+    </div>
+    <div class="ti-sep"></div>
+    <div class="ti">
+      <span class="ti-icon">🎯</span>
+      <div><div class="ti-name">Free Estimates</div><div class="ti-sub">No obligation, no pressure</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ SERVICES ══════════ -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-hd rv">
+      <div class="tag">Our Services</div>
+      <h2>Everything Your Property Needs</h2>
+      <div class="divider mx-auto"></div>
+      <p>From first coat to final brush stroke — we handle every painting project with precision and pride.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card rv" style="transition-delay:.05s">
+        <div class="svc-ico">🏠</div>
+        <h3>Interior Painting</h3>
+        <p>Transform your living spaces with smooth, flawless interior finishes. We prep, prime, and paint every room to perfection.</p>
+        <div class="svc-link">Learn more →</div>
+      </div>
+      <div class="svc-card rv" style="transition-delay:.1s">
+        <div class="svc-ico">🏢</div>
+        <h3>Exterior Painting</h3>
+        <p>Weather-resistant coatings that boost curb appeal and protect your home from California's harsh sun and elements.</p>
+        <div class="svc-link">Learn more →</div>
+      </div>
+      <div class="svc-card rv" style="transition-delay:.15s">
+        <div class="svc-ico">🧱</div>
+        <h3>Stucco Work</h3>
+        <p>Expert stucco repair, application, and finishing for lasting beauty and structural protection — the California standard.</p>
+        <div class="svc-link">Learn more →</div>
+      </div>
+      <div class="svc-card rv" style="transition-delay:.2s">
+        <div class="svc-ico">✏️</div>
+        <h3>Trim &amp; Detail Painting</h3>
+        <p>The details make all the difference. We meticulously paint baseboards, crown molding, doors, and decorative trim.</p>
+        <div class="svc-link">Learn more →</div>
+      </div>
+      <div class="svc-card rv" style="transition-delay:.25s">
+        <div class="svc-ico">🎨</div>
+        <h3>Color Consultation</h3>
+        <p>Not sure which colors to choose? Our experts guide you through palettes that match your style, light, and architecture.</p>
+        <div class="svc-link">Learn more →</div>
+      </div>
+      <div class="svc-card rv" style="transition-delay:.3s">
+        <div class="svc-ico">🏗️</div>
+        <h3>Commercial Painting</h3>
+        <p>Offices, retail spaces, and buildings painted efficiently with minimal disruption to your business operations.</p>
+        <div class="svc-link">Learn more →</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ ABOUT ══════════ -->
+<section class="about-sec" id="about">
+  <div class="wrap">
+    <div class="g2">
+      <!-- Image (shows first on mobile via order) -->
+      <div class="abt-img-wrap rvl" style="order:1;">
+        <img
+          src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80"
+          alt="Professional painting team at work"
+          loading="lazy"
+          width="800" height="460"
+        />
+        <div class="abt-badge">
+          <div class="num">10+</div>
+          <div class="lbl">Years in Business</div>
+        </div>
+        <div class="abt-star">
+          <div style="font-size:1.5rem;">⭐</div>
+          <div>
+            <div class="sn">4.9</div>
+            <div class="sl">Star Rating</div>
+          </div>
+        </div>
+      </div>
+      <!-- Text -->
+      <div class="abt-txt rvr" style="order:2;">
+        <div class="tag">About Us</div>
+        <h2>Local Craftsmen, <em>Exceptional</em> Results</h2>
+        <div class="divider" style="margin-bottom:1.5rem;"></div>
+        <p>California Decoration Painting Corp was founded right here in Baldwin Park with one simple mission: deliver premium painting quality that transforms homes and businesses across the San Gabriel Valley.</p>
+        <p>Our skilled, licensed painters bring craftsmanship and attention to detail to every project — from a single accent wall to a complete commercial repaint. We use only premium paints and proper surface preparation.</p>
+        <ul class="feat-list">
+          <li class="feat-item">
+            <div class="feat-chk">✓</div>
+            <div><strong>Licensed &amp; Fully Insured</strong><span> — California state certified, protected on every job</span></div>
+          </li>
+          <li class="feat-item">
+            <div class="feat-chk">✓</div>
+            <div><strong>On-Time, On-Budget</strong><span> — We respect your time and stick to our estimates</span></div>
+          </li>
+          <li class="feat-item">
+            <div class="feat-chk">✓</div>
+            <div><strong>Satisfaction Guaranteed</strong><span> — We don't leave until you're 100% happy</span></div>
+          </li>
+          <li class="feat-item">
+            <div class="feat-chk">✓</div>
+            <div><strong>Premium Materials Only</strong><span> — Sherwin-Williams &amp; Benjamin Moore products</span></div>
+          </li>
+        </ul>
+        <a href="#contact" class="btn btn-or" style="margin-top:2rem;">Get a Free Estimate</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ GALLERY ══════════ -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-hd rv">
+      <div class="tag">Our Work</div>
+      <h2>Before &amp; After Transformations</h2>
+      <div class="divider mx-auto"></div>
+      <p>Real results from real projects across Baldwin Park and surrounding areas.</p>
+    </div>
+    <div class="gal-grid">
+
+      <div class="gal-item rv" style="transition-delay:.05s">
+        <span class="ba-lbl">Before</span>
+        <img
+          src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=600&q=80"
+          alt="Home exterior before painting"
+          loading="lazy" width="600" height="400"
+        />
+        <div class="gal-ov"><span>Exterior Repaint – Baldwin Park</span></div>
+      </div>
+
+      <div class="gal-item rv" style="transition-delay:.1s">
+        <span class="ba-lbl after">After</span>
+        <img
+          src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=600&q=80"
+          alt="Home exterior after painting"
+          loading="lazy" width="600" height="400"
+        />
+        <div class="gal-ov"><span>Exterior Repaint – Baldwin Park</span></div>
+      </div>
+
+      <div class="gal-item rv" style="transition-delay:.15s">
+        <span class="ba-lbl">Before</span>
+        <img
+          src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=600&q=80"
+          alt="Interior room before painting"
+          loading="lazy" width="600" height="400"
+        />
+        <div class="gal-ov"><span>Interior Living Room – Covina</span></div>
+      </div>
+
+      <div class="gal-item rv" style="transition-delay:.2s">
+        <span class="ba-lbl after">After</span>
+        <img
+          src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=600&q=80"
+          alt="Interior room after painting"
+          loading="lazy" width="600" height="400"
+        />
+        <div class="gal-ov"><span>Interior Living Room – Covina</span></div>
+      </div>
+
+      <div class="gal-item rv" style="transition-delay:.25s">
+        <span class="ba-lbl">Before</span>
+        <img
+          src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=600&q=80"
+          alt="Wall before stucco repair"
+          loading="lazy" width="600" height="400"
+        />
+        <div class="gal-ov"><span>Stucco Repair – El Monte</span></div>
+      </div>
+
+      <div class="gal-item rv" style="transition-delay:.3s">
+        <span class="ba-lbl after">After</span>
+        <img
+          src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80"
+          alt="Home after stucco and painting"
+          loading="lazy" width="600" height="400"
+        />
+        <div class="gal-ov"><span>Stucco Repair – El Monte</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ TESTIMONIALS ══════════ -->
+<section class="test-sec" id="testimonials">
+  <div class="wrap">
+    <div class="sec-hd rv">
+      <div class="tag tag-dark">Client Reviews</div>
+      <h2>What Our Clients Say</h2>
+      <div class="divider mx-auto"></div>
+      <p>Trusted by homeowners across Baldwin Park, Covina, El Monte &amp; beyond.</p>
+    </div>
+    <div class="slider-wrap rv">
+      <div class="sl-track" id="slTr">
+        <div class="tc"><div class="tc-in">
+          <div class="tc-stars">★★★★★</div>
+          <p class="tc-txt">"Outstanding painting service! The team was professional, detail-oriented, and cleaned up perfectly after themselves. My house looks brand new. Highly recommend California Decoration Painting Corp!"</p>
+          <div class="tc-auth"><div class="tc-av">M</div><div><div class="tc-name">Maria G.</div><div class="tc-loc">Baldwin Park, CA</div></div></div>
+        </div></div>
+        <div class="tc"><div class="tc-in">
+          <div class="tc-stars">★★★★★</div>
+          <p class="tc-txt">"They finished the exterior ahead of schedule and the results exceeded my expectations. The color consultation was a game-changer — my house is now the best-looking on the block!"</p>
+          <div class="tc-auth"><div class="tc-av">J</div><div><div class="tc-name">James R.</div><div class="tc-loc">Covina, CA</div></div></div>
+        </div></div>
+        <div class="tc"><div class="tc-in">
+          <div class="tc-stars">★★★★★</div>
+          <p class="tc-txt">"Used them for stucco repair and exterior painting. Very honest about pricing, no hidden fees. The crew was respectful of our landscaping. Will definitely use them again."</p>
+          <div class="tc-auth"><div class="tc-av">L</div><div><div class="tc-name">Linda T.</div><div class="tc-loc">El Monte, CA</div></div></div>
+        </div></div>
+        <div class="tc"><div class="tc-in">
+          <div class="tc-stars">★★★★★</div>
+          <p class="tc-txt">"Hired them for our commercial office repaint over the weekend so our business wasn't disrupted. Absolutely professional from quote to final walkthrough. Flawless result."</p>
+          <div class="tc-auth"><div class="tc-av">D</div><div><div class="tc-name">David K.</div><div class="tc-loc">West Covina, CA</div></div></div>
+        </div></div>
+        <div class="tc"><div class="tc-in">
+          <div class="tc-stars">★★★★★</div>
+          <p class="tc-txt">"Best investment we've made in our home! The trim detail work was immaculate. I've gotten so many compliments from neighbors since the project finished. Worth every penny."</p>
+          <div class="tc-auth"><div class="tc-av">S</div><div><div class="tc-name">Sandra M.</div><div class="tc-loc">Azusa, CA</div></div></div>
+        </div></div>
+      </div>
+    </div>
+    <div class="sl-ctrl">
+      <button class="sl-btn" onclick="slide(-1)">←</button>
+      <div class="dots-row" id="dotsRow"></div>
+      <button class="sl-btn" onclick="slide(1)">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CTA BAND ══════════ -->
+<div class="cta-band">
+  <h2 class="rv">Ready to Transform Your Property?</h2>
+  <p class="rv" style="transition-delay:.1s">Get your free, no-obligation painting estimate today. We respond within hours.</p>
+  <div class="cta-btns rv" style="transition-delay:.2s">
+    <a href="#contact" class="btn btn-w">✏️ Request Free Quote</a>
+    <a href="tel:+16263243947" class="btn btn-ow">📞 +1 626-324-3947</a>
+  </div>
+</div>
+
+<!-- ══════════ CONTACT ══════════ -->
+<section id="contact">
+  <div class="wrap">
+    <div class="g2" style="align-items:start;">
+      <!-- Info -->
+      <div class="ci rvl">
+        <div class="tag">Contact Us</div>
+        <h2>Let's Start Your Project</h2>
+        <div class="divider" style="margin-bottom:1.5rem;"></div>
+        <p>Fill out the form and we'll get back to you within a few hours with a free estimate. Or call us directly — we love talking to homeowners about their vision.</p>
+        <div class="c-item">
+          <div class="c-ico">📞</div>
+          <div>
+            <div class="c-lbl">Phone</div>
+            <a href="tel:+16263243947">+1 (626) 324-3947</a>
+            <div class="c-sub">Mon–Sat, 7am–7pm</div>
+          </div>
+        </div>
+        <div class="c-item">
+          <div class="c-ico">📍</div>
+          <div>
+            <div class="c-lbl">Location</div>
+            <div style="color:var(--gray);font-size:.95rem;">Baldwin Park, California, USA</div>
+            <div class="c-sub">Serving the San Gabriel Valley</div>
+          </div>
+        </div>
+        <div class="c-item">
+          <div class="c-ico">💬</div>
+          <div>
+            <div class="c-lbl">WhatsApp</div>
+            <a href="https://wa.me/16263243947" target="_blank" rel="noopener">Message us on WhatsApp</a>
+            <div class="c-sub">Fast response guaranteed</div>
+          </div>
+        </div>
+      </div>
+      <!-- Form -->
+      <div class="rvr">
+        <div class="form-box">
+          <h3>Get Your Free Estimate</h3>
+          <form id="cForm" onsubmit="doSubmit(event)">
+            <div class="fg">
+              <label class="fl">Full Name *</label>
+              <input type="text" class="fc" placeholder="John Smith" required/>
+            </div>
+            <div class="fg">
+              <label class="fl">Phone Number *</label>
+              <input type="tel" class="fc" placeholder="+1 (626) 000-0000" required/>
+            </div>
+            <div class="fg">
+              <label class="fl">Service Needed</label>
+              <select class="fc">
+                <option value="">Select a service...</option>
+                <option>Interior Painting</option>
+                <option>Exterior Painting</option>
+                <option>Stucco Work</option>
+                <option>Trim &amp; Detail Painting</option>
+                <option>Color Consultation</option>
+                <option>Commercial Painting</option>
+                <option>Other / Multiple</option>
+              </select>
+            </div>
+            <div class="fg">
+              <label class="fl">Message</label>
+              <textarea class="fc" placeholder="Tell us about your project — size, location, timeline..."></textarea>
+            </div>
+            <button type="submit" class="f-sub">Send Request — It's Free 🎨</button>
+            <p class="f-note">No spam, no pressure. Free no-obligation estimate.</p>
+          </form>
+          <div class="ok-msg" id="okMsg">
+            <div class="em">🎉</div>
+            <h4>Thank You!</h4>
+            <p>We received your request and will be in touch within a few hours.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="ft-in">
+    <div class="ft-grid">
+      <div>
+        <div class="ft-brand">
+          <div class="ft-icon">🎨</div>
+          <div>
+            <div class="ft-name">California Decoration</div>
+            <div class="ft-sub-nm">Painting Corp</div>
+          </div>
+        </div>
+        <p>Premium residential &amp; commercial painting in Baldwin Park and the San Gabriel Valley, CA.</p>
+      </div>
+      <div>
+        <div class="ft-hd">Quick Links</div>
+        <ul class="ft-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Get a Quote</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-hd">Contact</div>
+        <div class="ft-ci">📞 <a href="tel:+16263243947">+1 (626) 324-3947</a></div>
+        <div class="ft-ci">📍 <span>Baldwin Park, CA 91706</span></div>
+        <div class="ft-ci">💬 <a href="https://wa.me/16263243947" target="_blank" rel="noopener">WhatsApp Us</a></div>
+      </div>
+    </div>
+    <div class="ft-copy">© 2025 California Decoration Painting Corp. All rights reserved. | Baldwin Park, California</div>
+  </div>
+</footer>
+
+<!-- ══════════ FLOATING BUTTONS ══════════ -->
+<a href="tel:+16263243947" class="fl-btn fl-call" title="Call Now">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21L8 10.5a11 11 0 005.5 5.5l1.113-2.224a1 1 0 011.21-.502l4.493 1.498A1 1 0 0121 15.72V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+  </svg>
+</a>
+<a href="https://wa.me/16263243947" target="_blank" rel="noopener" class="fl-btn fl-wa" title="WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#fff">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<!-- ══════════ JAVASCRIPT ══════════ -->
+<script>
+/* Navbar */
+const nb = document.getElementById('nb');
+window.addEventListener('scroll', () => nb.classList.toggle('sc', scrollY > 50), {passive:true});
+
+/* Mobile menu */
+document.getElementById('hbg').addEventListener('click', () =>
+  document.getElementById('mob').classList.toggle('open'));
+function closeMob(){ document.getElementById('mob').classList.remove('open'); }
+
+/* Smooth scroll */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if(t){ e.preventDefault(); t.scrollIntoView({behavior:'smooth',block:'start'}); }
+  });
+});
+
+/* Scroll reveal */
+const obs = new IntersectionObserver(es => {
+  es.forEach(e => { if(e.isIntersecting) e.target.classList.add('on'); });
+}, {threshold:0.10});
+document.querySelectorAll('.rv,.rvl,.rvr').forEach(el => obs.observe(el));
+
+/* Testimonial slider */
+let cur = 0;
+const tr = document.getElementById('slTr');
+const cards = tr.querySelectorAll('.tc');
+const dRow = document.getElementById('dotsRow');
+
+function vis(){ return innerWidth >= 1024 ? 3 : innerWidth >= 700 ? 2 : 1; }
+function totalSlides(){ return cards.length - vis() + 1; }
+
+function buildDots(){
+  dRow.innerHTML = '';
+  for(let i = 0; i < totalSlides(); i++){
+    const d = document.createElement('div');
+    d.className = 'dot-el' + (i === cur ? ' on' : '');
+    d.onclick = () => goTo(i);
+    dRow.appendChild(d);
+  }
+}
+
+function goTo(n){
+  cur = Math.max(0, Math.min(n, totalSlides()-1));
+  tr.style.transform = `translateX(-${(100/vis())*cur}%)`;
+  dRow.querySelectorAll('.dot-el').forEach((d,i) => d.classList.toggle('on', i===cur));
+}
+
+function slide(d){ goTo(cur + d); }
+
+buildDots();
+window.addEventListener('resize', () => { buildDots(); goTo(0); });
+setInterval(() => goTo(cur+1 >= totalSlides() ? 0 : cur+1), 5000);
+
+/* Form */
+function doSubmit(e){
+  e.preventDefault();
+  document.getElementById('cForm').style.display='none';
+  document.getElementById('okMsg').classList.add('show');
+}
+</script>
+</body>
+</html>
